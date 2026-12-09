@@ -1,2 +1,38 @@
-# EasyCNGFinder
-EasyCNGFinder is a clean and user-friendly frontend web application that displays current CNG prices and nearby CNG stations using a static dataset. It also includes a demo “Book Now” feature to simulate a booking flow. Designed to showcase UI design, layout structuring, and real-world problem understanding.
+🚗 EasyCNGFinder
+EasyCNGFinder is a simple and responsive frontend web application that helps users quickly check CNG prices and nearby CNG stations using static data.
+The project also includes a demo "Book Now" option to represent how a real booking feature would look in a production system.
+
+This project is created to demonstrate frontend development skills, UI design, and problem-solving for real-world use cases.
+
+🌟 Features
+📍 Displays nearby CNG stations (static data)
+⛽ Shows current CNG price information
+🧭 Clean and user-friendly UI
+🖱️ Demo "Book Now" button (UI only)
+📱 Responsive design for desktop and mobile
+🛠️ Tech Stack
+HTML5
+CSS3
+JavaScript
+🚀 How to Run the Project
+Download or clone the repository
+Open index.html in your browser
+Explore the UI and features
+No backend or database is used in this version.
+
+📸 Demo
+🎥 A screen recording of the project is available below to showcase the complete UI flow.
+
+(Attach video or GIF here)
+
+🔮 Future Improvements
+Live CNG price integration using APIs
+Google Maps integration for real locations
+Backend support for real booking
+User login & history
+👨‍💻 Author
+Krishna Vatanevakil
+BTech Computer Engineering Student
+
+📸 Demo
+EasyCNGFinder Demo
